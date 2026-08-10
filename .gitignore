@@ -1,0 +1,16 @@
+# Dossiers de compilation CMake
+build/
+out/
+bin/
+
+# Fichiers générés par la compilation
+*.exe
+*.obj
+*.o
+*.dll
+*.lib
+
+# Fichiers de configuration de l'éditeur (optionnel mais recommandé)
+.vscode/
+
+data/*.csv

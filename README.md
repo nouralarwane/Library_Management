@@ -37,7 +37,7 @@ To compile and run this project, you will need:
 ## 💻 Installation & Usage
 
 **1. Clone the repository**
-> git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git
+> git clone [https://github.com/nouralarwane/Library_Management.git](https://github.com/nouralarwane/Library_Management.git)
 > cd YOUR-REPOSITORY-NAME
 
 **2. Prepare the data folder**
